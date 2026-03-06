@@ -1,8 +1,8 @@
 export class Monster {
   constructor() {
     this.name = "Goblin";
-    this.hp = 80;
-    this.attackPower = 15;
+    this.hp = 100;
+    this.attackPower = 5;
   }
 
   attack(target) {
