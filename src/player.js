@@ -2,7 +2,7 @@ export class Player {
   constructor(name) {
     this.name = name;
     this.hp = 100;
-    this.attackPower = 5;
+    this.attackPower = 23;
   }
 
   attack(target) {
@@ -11,3 +11,13 @@ export class Player {
     return damage;
   }
 }
+
+
+
+
+
+// commits semanticos
+
+// main
+// develop
+// feature/

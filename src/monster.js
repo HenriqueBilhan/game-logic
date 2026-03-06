@@ -2,7 +2,7 @@ export class Monster {
   constructor() {
     this.name = "Goblin";
     this.hp = 100;
-    this.attackPower = 5;
+    this.attackPower = 20;
   }
 
   attack(target) {
